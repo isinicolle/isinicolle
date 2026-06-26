@@ -25,7 +25,28 @@
 
 </div>
 
+# Hi! I'm Isis Nicolle Zapata Florentino 👋
 
+I am a **Computer Science Engineer**, graduated with **Magna Cum Laude** honors (Top 3 of my class) from UNICAH, where I optimized a 5-year degree to complete it in just **3.5 years**. 
+
+My cognitive framework is entirely driven by coherence, pattern recognition, and pure logic, powered by my neurobiological configuration: **Unmasked Level 2 Autism (ASD), High Cognitive Capacities (Giftedness)**, and an **ENTJ-A (The Commander)** personality profile. I don't waste energy masking; I invest it in building hyper-efficient software and optimizing complex systems.
+
+---
+
+## 🚀 Key Milestones & Track Record
+
+* 🥇 **Historical Excellence:** Valedictorian in high school (94% GPA + graduation speech) and University Gold Medal for Academic Excellence (2021-2022).
+* 🌍 **Breaking Barriers:** First woman from Honduras to be accepted into global elite tech programs: **GitHub Campus Experts** and **Microsoft Learn Student Ambassadors (MLSA)**.
+* 📚 **Hyperfocus in Action:** Built a robust knowledge ecosystem backed by **over 305 international certifications**.
+
+---
+
+## 🛠️ My Digital Ecosystem
+
+* 🌐 **Website / Portfolio:** Explore all my live projects, detailed experience, and credentials here: https://isinicolle.github.io/
+* 📌 **Discord:** isinicolle#1105
+
+Software is pure binary logic: it either works or it doesn't. My mission is to architect massive tech solutions under that exact same premise of absolute efficiency.
 
 ______
 
