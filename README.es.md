@@ -34,7 +34,7 @@ Mi enfoque mental está completamente regido por la coherencia, la detección de
 * 🥇 **Excelencia Histórica:** Primer lugar de mi promoción en secundaria (promedio 94% y discurso de graduación) y Medalla de Oro a la Excelencia Académica Universitaria (2021-2022).
 * 🌍 **Rompiendo Barreras:** Primera mujer de Honduras en ser aceptada como **GitHub Campus Expert** y **Microsoft Learn Student Ambassador (MLSA)**.
 * 📚 **Hiperfoco en Acción:** He construido un ecosistema de conocimiento documentado con **más de 305 certificaciones internacionales**.
-
+* ⚖️ **Defensa Legal y de Derechos Humanos:** Se profundizó el enfoque en la legislación sobre discapacidad y los marcos de derechos humanos para defender activamente contra el acoso y la discriminación, aprovechando la certificación oficial SEDESOL y diagnósticos formales de discapacidad neurodesarrollativa y psicosocial (Trastorno del Espectro Autista / Síndrome de Asperger), bajo marcos legales donde dirigirse a personas con el Trastorno del Espectro Autista constituye una circunstancia Penal agravante.
 ---
 
 ## 🛠️ Mi Ecosistema Digital
