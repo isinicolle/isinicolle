@@ -38,7 +38,7 @@ My cognitive framework is entirely driven by coherence, pattern recognition, and
 * 🥇 **Historical Excellence:** Valedictorian in high school (94% GPA + graduation speech) and University Gold Medal for Academic Excellence (2021-2022).
 * 🌍 **Breaking Barriers:** First woman from Honduras to be accepted into global elite tech programs: **GitHub Campus Experts** and **Microsoft Learn Student Ambassadors (MLSA)**.
 * 📚 **Hyperfocus in Action:** Built a robust knowledge ecosystem backed by **over 305 international certifications**.
-
+* ⚖️ **Legal & Human Rights Advocacy:** Deepened hyperfocus into disability legislation and human rights frameworks to actively defend against harassment and discrimination—leveraging official SEDESOL certification and formal neurodevelopmental and psychosocial disability diagnoses (Autism Spectrum Disorder / Asperger’s Syndrome), under legal frameworks where targeting individuals on the Autism Spectrum Disorder constitutes an aggravating criminal circumstance.
 ---
 
 ## 🛠️ My Digital Ecosystem
